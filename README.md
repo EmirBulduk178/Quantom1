@@ -44,11 +44,11 @@ Dette viser at qubitene er sammenfiltrede (entangled) og oppfører seg som ett k
 
 ### Bell State Circuit
 
-![Bell Circuit](images/bell_circuit.png)
+![Bell Circuit](images/bell_circuit.png.jpg)
 
 ### Histogram
 
-![Histogram](images/histogram.png)
+![Histogram](images/histogram.png.jpg)
 
 ## Installasjon
 
